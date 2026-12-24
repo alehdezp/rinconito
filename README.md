@@ -4,6 +4,20 @@
 
 Minijuegos de fiesta para jugar en el salón: **la pantalla es el ordenador (o la tele conectada a él) y los mandos son vuestros móviles**, Android o iPhone. No hay que instalar ninguna app: se escanea un QR y listo. Se usan el giroscopio, la pantalla táctil y la vibración del móvil.
 
+## Los 15 minijuegos en acción
+
+Cada partida dura 12 segundos. Pulsa una imagen para descargar el vídeo en Full HD o [consulta la colección completa](https://github.com/alehdezp/rinconito/releases/tag/videos-minijuegos).
+
+| | | |
+| :---: | :---: | :---: |
+| [![Partida de Sumo Rodante](docs/videos/01-sumo-rodante.webp)](https://github.com/alehdezp/rinconito/releases/download/videos-minijuegos/01-sumo-rodante.mp4)<br>**Sumo Rodante** | [![Partida de Cuesta Abajo](docs/videos/02-cuesta-abajo.webp)](https://github.com/alehdezp/rinconito/releases/download/videos-minijuegos/02-cuesta-abajo.mp4)<br>**Cuesta Abajo** | [![Partida de Bolas Locas](docs/videos/03-bolas-locas.webp)](https://github.com/alehdezp/rinconito/releases/download/videos-minijuegos/03-bolas-locas.mp4)<br>**Bolas Locas** |
+| [![Partida de Cabras a Tope](docs/videos/04-cabras-a-tope.webp)](https://github.com/alehdezp/rinconito/releases/download/videos-minijuegos/04-cabras-a-tope.mp4)<br>**Cabras a Tope** | [![Partida de Cabra al Risco](docs/videos/05-cabra-al-risco.webp)](https://github.com/alehdezp/rinconito/releases/download/videos-minijuegos/05-cabra-al-risco.mp4)<br>**Cabra al Risco** | [![Partida de ¡Al Baile de Magos!](docs/videos/06-al-baile-de-magos.webp)](https://github.com/alehdezp/rinconito/releases/download/videos-minijuegos/06-al-baile-de-magos.mp4)<br>**¡Al Baile de Magos!** |
+| [![Partida de A por Morenas](docs/videos/07-a-por-morenas.webp)](https://github.com/alehdezp/rinconito/releases/download/videos-minijuegos/07-a-por-morenas.mp4)<br>**A por Morenas** | [![Partida de La Pella Más Grande](docs/videos/08-la-pella-mas-grande.webp)](https://github.com/alehdezp/rinconito/releases/download/videos-minijuegos/08-la-pella-mas-grande.mp4)<br>**La Pella Más Grande** | [![Partida de Minigolf a Toda Leche](docs/videos/09-minigolf-a-toda-leche.webp)](https://github.com/alehdezp/rinconito/releases/download/videos-minijuegos/09-minigolf-a-toda-leche.mp4)<br>**Minigolf a Toda Leche** |
+| [![Partida de Cholazo Limpio](docs/videos/10-cholazo-limpio.webp)](https://github.com/alehdezp/rinconito/releases/download/videos-minijuegos/10-cholazo-limpio.mp4)<br>**Cholazo Limpio** | [![Partida de ¡Que Viene la Lava!](docs/videos/11-que-viene-la-lava.webp)](https://github.com/alehdezp/rinconito/releases/download/videos-minijuegos/11-que-viene-la-lava.mp4)<br>**¡Que Viene la Lava!** | [![Partida de Duelo al Amanecer](docs/videos/12-duelo-al-amanecer.webp)](https://github.com/alehdezp/rinconito/releases/download/videos-minijuegos/12-duelo-al-amanecer.mp4)<br>**Duelo al Amanecer** |
+| [![Partida de Camarero Loco](docs/videos/13-camarero-loco.webp)](https://github.com/alehdezp/rinconito/releases/download/videos-minijuegos/13-camarero-loco.mp4)<br>**Camarero Loco** | [![Partida de Pesca Revuelta](docs/videos/14-pesca-revuelta.webp)](https://github.com/alehdezp/rinconito/releases/download/videos-minijuegos/14-pesca-revuelta.mp4)<br>**Pesca Revuelta** | [![Partida de Laberinto a 4 Manos](docs/videos/15-laberinto-a-4-manos.webp)](https://github.com/alehdezp/rinconito/releases/download/videos-minijuegos/15-laberinto-a-4-manos.mp4)<br>**Laberinto a 4 Manos** |
+
+## Mandos y jugadores
+
 | Minijuego | Mando | Jugadores |
 | --- | --- | --- |
 | 🤼 **Sumo Rodante**: bolas sobre una plataforma que se desmorona; embiste y tira a los demás al agua. Si te caes, sigues jugando como pato y disparas chorros. | Inclinar (bandeja) + 1 botón | 2–4 |
