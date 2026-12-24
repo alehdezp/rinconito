@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rinconito</title>
+    <link rel="icon" href="/assets/icon.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="stage"></canvas>
+
+    <div id="menu">
+      <header class="top">
+        <h1 class="logo">RINCONITO</h1>
+        <p class="tagline">Minijuegos de fiesta · tu móvil es el mando</p>
+      </header>
+
+      <div class="cols">
+        <aside class="join-card">
+          <h2>Únete</h2>
+          <div id="qr" class="qr"><span class="muted">Cargando…</span></div>
+          <div id="url" class="url"></div>
+          <ol class="steps">
+            <li>Conecta el móvil a <b>la misma Wi-Fi</b> que este ordenador.</li>
+            <li>Escanea el código con la cámara.</li>
+            <li>Si sale un aviso de seguridad: <b>Avanzado → Continuar</b> (Android) o <b>Mostrar detalles → visitar</b> (iPhone). Es tu propio ordenador.</li>
+            <li>Ponte un nombre y acepta el permiso de movimiento.</li>
+          </ol>
+        </aside>
+
+        <section class="main">
+          <div class="section-head">
+            <h2>Jugadores</h2>
+            <button id="bots" class="toggle" data-focus="bots"></button>
+          </div>
+          <div id="slots" class="slots"></div>
+
+          <div class="section-head">
+            <h2>Minijuegos</h2>
+          </div>
+          <div id="games" class="games"></div>
+          <div id="detail" class="detail"></div>
+        </section>
+      </div>
+
+      <footer class="foot">
+        <span><kbd>←</kbd><kbd>→</kbd><kbd>↑</kbd><kbd>↓</kbd> elegir · <kbd>Enter</kbd> jugar · <kbd>B</kbd> bots · <kbd>M</kbd> sonido · <kbd>Esc</kbd> volver al menú</span>
+        <span>El primer jugador (👑) maneja el menú desde su móvil</span>
+        <button id="sound" class="sound"></button>
+      </footer>
+    </div>
+
+    <div id="toast" class="toast" hidden></div>
+    <div id="blocked" class="blocked" hidden></div>
+
+    <script src="/socket.io/socket.io.min.js"></script>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
