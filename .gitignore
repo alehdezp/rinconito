@@ -2,3 +2,4 @@ node_modules/
 .cert/
 smoke-shots/
 .DS_Store
+.pi/
