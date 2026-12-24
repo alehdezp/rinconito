@@ -12,6 +12,16 @@ export const GAMES = [
     load: () => import('./sumo.js'),
   },
   {
+    id: 'trompos',
+    title: '¡Trompazo!',
+    icon: '🌪️',
+    color: '#ff5a1f',
+    desc: 'Peonzas de combate: tira de la cuerda, clávate, embiste y carga el poder para soltar a tu bestia. ¡Que sale un dragón!',
+    players: '2–4 jugadores · deslizar',
+    minPlayers: 2,
+    load: () => import('./trompos/game.js'),
+  },
+  {
     id: 'cuesta-abajo',
     title: 'Cuesta Abajo',
     icon: '🛒',

@@ -5,7 +5,7 @@ import { GAMES } from './games/registry.js';
 export const SLOT_COLORS = ['#ff4757', '#3e8bff', '#2ed573', '#ffc312'];
 const BOT_NAMES = ['Paco', 'Lola', 'Manolo', 'Conchi'];
 const MAX_PLAYERS = 4;
-const COLS = 5; // igual que `.games` en style.css y que tools/smoke.mjs
+const COLS = 6; // igual que `.games` en style.css y que tools/smoke.mjs
 
 const canvas = document.getElementById('stage');
 const g = canvas.getContext('2d');

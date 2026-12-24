@@ -79,8 +79,8 @@ try {
   if (!order.includes(GAME)) throw new Error(`no existe el minijuego ${GAME}`);
   await screen.evaluate((id) => window.__rinconito.unlock(id), GAME); // probar también los «Próximamente»
   const at = order.indexOf(GAME);
-  for (let i = 0; i < Math.floor(at / 5); i++) host.emit('btn', { b: 'down' });
-  for (let i = 0; i < at % 5; i++) host.emit('btn', { b: 'right' });
+  for (let i = 0; i < Math.floor(at / 6); i++) host.emit('btn', { b: 'down' });
+  for (let i = 0; i < at % 6; i++) host.emit('btn', { b: 'right' });
   await sleep(300);
   host.emit('btn', { b: 'a' });
   await screen.waitForFunction((id) => window.__rinconito.app.mode === 'game' && window.__rinconito.app.gameDef.id === id, GAME, { timeout: 8000 });

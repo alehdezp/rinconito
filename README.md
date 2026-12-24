@@ -21,6 +21,7 @@ Cada partida dura 12 segundos. Pulsa una imagen para descargar el vídeo en Full
 | Minijuego | Mando | Jugadores |
 | --- | --- | --- |
 | 🤼 **Sumo Rodante**: bolas sobre una plataforma que se desmorona; embiste y tira a los demás al agua. Si te caes, sigues jugando como pato y disparas chorros. | Inclinar (bandeja) + 1 botón | 2–4 |
+| 🌪️ **¡Trompazo!**: peonzas de combate en tres asaltos. Se lanza tirando de la cuerda justo en el «¡YA!»; el giro es la vida y se pierde al chocar o al salir por un hueco. Clavarse a tiempo devuelve el golpe. Pegando y corriendo por el raíl se carga la bestia (dragón, morena, guirre o cabra titán), y si dos la sueltan a la vez hay duelo. Quien cae tira papas desde la grada. | Arrastrar para moverse + botón de embestir (mantener y soltar) + botón de bestia | 2–4 |
 | 🛒 **Cuesta Abajo**: carrera de carritos del súper calle abajo, con pantalla partida; esquiva, roza para cargar petardos y tira sandías. | Volante (girar el móvil) + 3 botones | 1–4 |
 | 🍌 **Bolas Locas**: bola canaria por turnos y con sabotaje; uno arrima la bola al mingue y los demás le tiran plátanos, sacos de papas, gofio, cabras y bombas. | Balancear el brazo para lanzar; inclinar + 1 botón para sabotear | 2–4 |
 | 🐐 **Cabras a Tope**: carrera en 3D de cabras y vaqueros sobre el mar de nubes, con looping. Eliges jinete (hasta un plátano), cabra y sombrero; hay backflips, kickflips, 360 y un lazo para echar para atrás al de delante si te pones justo detrás. | Volante + LAZO y SALTAR | 1–4 |
@@ -57,6 +58,7 @@ npm start
 El primero que entra (👑) maneja el menú desde su móvil. Desde el teclado: flechas + Enter, **B** bots, **M** sonido, **Esc** volver al menú. Para probar sin móvil:
 
 - **Sumo:** WASD + espacio.
+- **¡Trompazo!:** flechas o WASD, espacio (cuerda, mantener y soltar para embestir, tocar en el duelo), E (bestia).
 - **Cuesta Abajo:** ← →, Shift (derrape), espacio (petardo), E (objeto).
 - **Cabras a Tope:** ← →, espacio (saltar y trucos), E (lazo).
 - **Cabra al Risco:** flechas o WASD + espacio (saltar en esa dirección), E (súper brinco o bandera), Q (piedra).
@@ -92,7 +94,7 @@ El primero que entra (👑) maneja el menú desde su móvil. Desde el teclado: f
 - **HTTPS con certificado propio.** Los navegadores solo dan el giroscopio en páginas HTTPS, así que el servidor genera un certificado al arrancar (carpeta `.cert/`, no se sube a git).
 - **iPhone: «HTTP» en vez de «WS».** Safari no acepta WebSocket seguro con un certificado propio. Socket.IO pasa entonces a peticiones HTTP normales: funciona, pero con algo más de latencia. Hay dos formas de arreglarlo, pendientes para más adelante: un dominio con certificado válido, o instalar en el iPhone una autoridad propia con `mkcert`.
 - **La lógica de los juegos vive en la pantalla.** El servidor no conoce ningún minijuego; los mandos son «tontos» y la pantalla les dice qué mostrar (`lobby`, `tilt`, `wheel`, `results`…).
-- **Todo es dibujo y sonido generados por código**, con Canvas 2D, WebAudio y, en Cabras a Tope, Cabra al Risco, ¡Al Baile de Magos!, A por Morenas, La Pella Más Grande, Minigolf y Cholazo Limpio, 3D con [Three.js](https://threejs.org) (licencia MIT, copiado en `public/vendor/`). No hay ficheros de arte ni música, así que no hay licencias que pagar.
+- **Todo es dibujo y sonido generados por código**, con Canvas 2D, WebAudio y, en ¡Trompazo!, Cabras a Tope, Cabra al Risco, ¡Al Baile de Magos!, A por Morenas, La Pella Más Grande, Minigolf y Cholazo Limpio, 3D con [Three.js](https://threejs.org) (licencia MIT, copiado en `public/vendor/`). No hay ficheros de arte ni música, así que no hay licencias que pagar.
 
 ### Mapa de ficheros
 
@@ -107,6 +109,7 @@ public/screen/             la pantalla (en /screen/)
   js/audio.js              efectos y música sintetizados
   js/games/registry.js     catálogo del menú
   js/games/sumo.js         Sumo Rodante
+  js/games/trompos/        ¡Trompazo! (looks.js bestias y puntas · game.js lógica · models.js peonzas y bestias · stage.js estadio · render.js cámara, efectos y HUD)
   js/games/bolas.js        Bolas Locas
   js/games/cabras/         Cabras a Tope (track.js camino · game.js lógica · render.js 3D · models.js cabras y jinetes · looks.js lo que se puede elegir)
   js/games/risco/          Cabra al Risco (mountains.js montañas y repisas · game.js lógica · looks.js lo que se elige · models.js cabras · stage.js escenario · render.js pantalla partida y HUD)
