@@ -13,6 +13,8 @@ const SONGS = {
   isa: { bpm: 176, bar: 12, chords: [[60, 'M'], [55, 'M'], [55, 'M'], [60, 'M'], [60, 'M'], [53, 'M'], [55, 'M'], [60, 'M']], kick: 12, lead: 'triangle', vol: 0.85 },
   trompos: { bpm: 164, chords: [[52, 'm'], [52, 'm'], [48, 'M'], [50, 'M']], kick: 4, clap: true, lead: 'sawtooth', vol: 0.8 },
   menu: { bpm: 104, chords: [[57, 'm'], [53, 'M'], [48, 'M'], [55, 'M']], kick: 8, clap: false, lead: 'triangle', vol: 0.55 },
+  // Vóley playa: sol, palmas a contratiempo y mucho ritmo.
+  playa: { bpm: 118, chords: [[60, 'M'], [55, 'M'], [57, 'm'], [53, 'M']], kick: 4, clap: true, lead: 'triangle', vol: 0.8 },
 };
 const ARP = [0, 1, 2, 1, 3, 2, 1, 2, 0, 1, 2, 3, 4, 3, 2, 1];
 

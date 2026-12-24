@@ -32,6 +32,7 @@ Cada partida dura 12 segundos. Pulsa una imagen para descargar el vídeo en Full
 | ⛳ **Minigolf a Toda Leche**: los cuatro a la vez en seis hoyos en 3D; no cuentan los golpes, cuentan los segundos. En la arena se sacude el móvil y quien acaba vuelve como gaviota a picotear las bolas de los demás. | Inclinar para apuntar + golpe de muñeca | 1–4 |
 | 🩴 **Cholazo Limpio**: cuatro abuelas con chaleco de plumas y pelo rubio corto reparten cholazos a sus nietos (los de su color) en el patio, la plaza y el salón en Nochebuena. La chola va hacia donde deslizas el dedo y, si curvas al final, gira y rodea los muebles. Tirando se carga una ráfaga. Acertar seguido multiplica, el que se burla vale más y el nieto del vecino da medio punto. | Deslizar el dedo + botón de súper cholazo | 1–4 |
 | 🧩 **Laberinto a 4 Manos**: cooperativo; cada uno sube o baja una esquina del tablero para llevar las bolas a la meta. Seis niveles, y hay que ganar tres. | Levantar o bajar la punta del móvil + BRINCO | 2–4 |
+| 🏐 **Vóley Salado**: 2 contra 2 en la arena con reglas de vóley playa: punto por jugada, a 15 con ventaja de dos (tope 17), saque alterno dentro de cada pareja y cambio de campo cada 5 puntos. Saca cuando la mirilla pase por donde quieras mandarla, recibe, coloca y remata apuntando con el joystick; la red perdona algún let y el bloqueo cuenta como toque. | Joystick + 1 botón | 4 (2 contra 2) |
 | 🌋 **¡Que Viene la Lava!**: salto del pastor; baja el barranco a brincos con el garrote mientras te persigue la lava. Si te quema, vuelves como guirre y tiras cosas a los demás. | Inclinar + 1 botón | 2–4 |
 | 🍻 **Camarero Loco**: tu móvil es la bandeja; lleva cañas por un guachinche abarrotado sin derramarlas. Inclinar mucho es ir rápido, pero los vasos resbalan. | Inclinar (bandeja) + grito para apartar a la gente | 1–4 |
 | 🎣 **Pesca Revuelta**: lanza la caña, da un tirón cuando piquen y recoge haciendo círculos. Se roban peces, se enredan las líneas y al final sale una guagua hundida. | Golpe de muñeca, tirón y girar como un carrete | 1–4 |
@@ -72,6 +73,7 @@ El primero que entra (👑) maneja el menú desde su móvil. Desde el teclado: f
 - **Pesca Revuelta:** espacio (mantener y soltar para lanzar, tirón, recoger), WASD (mover el anzuelo), E (tirar un trasto).
 - **Duelo al Amanecer:** espacio (desenfundar).
 - **Laberinto a 4 Manos:** W/S (subir y bajar tu esquina), espacio (brinco).
+- **Vóley Salado:** WASD o flechas (moverte por tu campo), espacio (sacar, recibir, colocar, rematar o bloquear; al rematar, apuntas con la dirección que lleves pulsada).
 - **Bolas Locas:** A/D apunta, mantener espacio carga y soltar lanza; de saboteador, WASD + espacio.
 
 ### Si algo no conecta
@@ -94,7 +96,7 @@ El primero que entra (👑) maneja el menú desde su móvil. Desde el teclado: f
 - **HTTPS con certificado propio.** Los navegadores solo dan el giroscopio en páginas HTTPS, así que el servidor genera un certificado al arrancar (carpeta `.cert/`, no se sube a git).
 - **iPhone: «HTTP» en vez de «WS».** Safari no acepta WebSocket seguro con un certificado propio. Socket.IO pasa entonces a peticiones HTTP normales: funciona, pero con algo más de latencia. Hay dos formas de arreglarlo, pendientes para más adelante: un dominio con certificado válido, o instalar en el iPhone una autoridad propia con `mkcert`.
 - **La lógica de los juegos vive en la pantalla.** El servidor no conoce ningún minijuego; los mandos son «tontos» y la pantalla les dice qué mostrar (`lobby`, `tilt`, `wheel`, `results`…).
-- **Todo es dibujo y sonido generados por código**, con Canvas 2D, WebAudio y, en ¡Trompazo!, Cabras a Tope, Cabra al Risco, ¡Al Baile de Magos!, A por Morenas, La Pella Más Grande, Minigolf y Cholazo Limpio, 3D con [Three.js](https://threejs.org) (licencia MIT, copiado en `public/vendor/`). No hay ficheros de arte ni música, así que no hay licencias que pagar.
+- **Todo es dibujo y sonido generados por código**, con Canvas 2D, WebAudio y, en ¡Trompazo!, Cabras a Tope, Cabra al Risco, ¡Al Baile de Magos!, A por Morenas, La Pella Más Grande, Minigolf, Cholazo Limpio y Vóley Salado, 3D con [Three.js](https://threejs.org) (licencia MIT, copiado en `public/vendor/`). No hay ficheros de arte ni música, así que no hay licencias que pagar.
 
 ### Mapa de ficheros
 
@@ -113,6 +115,7 @@ public/screen/             la pantalla (en /screen/)
   js/games/bolas.js        Bolas Locas
   js/games/cabras/         Cabras a Tope (track.js camino · game.js lógica · render.js 3D · models.js cabras y jinetes · looks.js lo que se puede elegir)
   js/games/risco/          Cabra al Risco (mountains.js montañas y repisas · game.js lógica · looks.js lo que se elige · models.js cabras · stage.js escenario · render.js pantalla partida y HUD)
+  js/games/voley/          Vóley Salado (game.js reglas, física e IA · render.js cámara y HUD · stage.js playa y red · models.js atletas y balón)
   js/games/baile/          ¡Al Baile de Magos! (route.js recorrido · ropa.js prendas · game.js lógica · el resto, modelos, escenario y pantalla partida)
   js/games/morenas/        A por Morenas (charcos.js charcos · game.js lógica · models.js morenas y pescadores · stage.js escenario · render.js cámara y HUD)
   js/games/pella/          La Pella Más Grande (course.js recorrido · looks.js lo que se elige · game.js lógica · models.js pella e ingredientes · stage.js escenario · render.js pantalla partida, báscula y HUD)

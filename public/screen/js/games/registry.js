@@ -161,4 +161,14 @@ export const GAMES = [
     minPlayers: 2,
     load: () => import('./laberinto.js'),
   },
+  {
+    id: 'voley',
+    title: 'Vóley Salado',
+    icon: '🏐',
+    color: '#ffb02e',
+    desc: '2 contra 2 en la arena: saca, recibe, coloca y remata. Punto por jugada, a 15 con ventaja de dos, saque alterno y cambio de campo a los 5.',
+    players: '4 jugadores · 2 contra 2',
+    minPlayers: 4,
+    load: () => import('./voley/game.js'),
+  },
 ];
